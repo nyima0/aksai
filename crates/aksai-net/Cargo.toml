@@ -1,0 +1,17 @@
+[package]
+name = "aksai-net"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+aksai-core = { path = "../aksai-core" }
+aksai-wasm = { path = "../aksai-wasm" }
+tokio.workspace = true
+serde.workspace = true
+bincode.workspace = true
+blake3.workspace = true
+thiserror.workspace = true
+x25519-dalek.workspace = true
+rand.workspace = true
+hex.workspace = true
